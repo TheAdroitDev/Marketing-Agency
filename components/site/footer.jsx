@@ -92,7 +92,7 @@ export default function Footer() {
             <div className="max-w-6xl mx-auto space-y-12 sm:space-y-14">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-8 border-b border-zinc-200/80">
                     <Link href="/" className="inline-block shrink-0" aria-label="AK Prints home">
-                        <Image src="/ak-logo-2.png" alt="AK Prints" width={130} height={38} className="h-8 sm:h-9 w-auto object-contain" />
+                        <Image src="/ak-logo-2.png" alt="AK Prints" width={108} height={36} className="h-8 sm:h-9 w-auto object-contain" />
                     </Link>
                     <SocialIcons />
                 </div>
