@@ -277,7 +277,7 @@ export default function Navbar() {
                     <Image
                         src="/ak-logo-2.png"
                         alt="AK Prints"
-                        width={130}
+                        width={108}
                         height={36}
                         priority
                         className="h-8 sm:h-9 w-auto object-contain group-hover:scale-105 transition-transform"
