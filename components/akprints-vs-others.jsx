@@ -195,7 +195,7 @@ export default function AkprintsVsOthers() {
                     <Image
                       src="/ak-logo-2.png"
                       alt="Ak Prints"
-                      width={140}
+                      width={138}
                       height={46}
                       className="h-7 sm:h-8 w-auto object-contain"
                     />
