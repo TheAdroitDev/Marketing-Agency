@@ -16,7 +16,7 @@ const crumbs = [
 const faqs = [
     {
         q: 'How much does a website cost at AK Prints?',
-        a: 'A Basic Website hand-coded in HTML, CSS and JavaScript starts at ₹20,000. A Standard Website with enhanced SEO, enhanced design and a guaranteed 100/100 Lighthouse SEO report starts at ₹30,000.',
+        a: 'A Basic Website built on HTML, CSS and JavaScript starts at ₹20,000. A Standard Website with enhanced SEO, enhanced design and a guaranteed 100/100 Lighthouse SEO report starts at ₹30,000.',
     },
     {
         q: 'How much does an e-commerce website cost?',
