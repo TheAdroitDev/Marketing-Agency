@@ -2,7 +2,7 @@ import { Check } from 'lucide-react'
 import { formatINR } from '@/lib/site'
 import { Card } from './ui'
 
-// Server-rendered price cards, so every price is in the HTML for crawlers.
+// Server-rendered price cards, so every price is in the HTML for crawlers....
 export default function PlanTable({ plans }) {
     return (
         <ul className={`grid grid-cols-1 sm:grid-cols-2 ${plans.length > 2 ? 'lg:grid-cols-4' : ''} gap-3.5 sm:gap-4`}>
