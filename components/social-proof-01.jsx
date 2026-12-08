@@ -5,7 +5,7 @@ import Image from "next/image"
 
 export default function SocialProof01() {
   return (
-    <div className="w-full overflow-hidden pt-10 sm:pt-14 pb-12 sm:pb-16 bg-[#fafaf9]">
+    <div className="w-full overflow-hidden pt-10 sm:pt-14 pb-10 sm:pb-16 bg-[#fafaf9]">
       <div className="max-w-5xl mx-auto px-6">
         <h2 className="text-center text-lg sm:text-xl md:text-[22px] font-medium text-zinc-800 mb-8 sm:mb-10 tracking-tight">
           Trusted by high-growth brands and modern businesses
@@ -23,9 +23,13 @@ export default function SocialProof01() {
             </LogosCarousel>
           </div>
 
-          <div className="grid grid-cols-3 sm:hidden gap-3 items-center justify-items-center">
-            {COMPANY_LIST.slice(0, 3).map((company) => (
-              <div key={company.name} className="flex items-center justify-center h-14 w-full px-1">
+          {/* Phones: every logo in a 2-column grid, each scaled to fit its cell */}
+          <div className="grid grid-cols-2 sm:hidden gap-x-4 gap-y-6 items-center justify-items-center">
+            {COMPANY_LIST.map((company) => (
+              <div
+                key={company.name}
+                className="flex items-center justify-center h-10 w-full min-w-0 [&>div]:px-0 [&_img]:max-h-8 [&_img]:max-w-full [&_img]:w-auto [&_img]:h-auto"
+              >
                 <company.logo />
               </div>
             ))}
